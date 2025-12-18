@@ -8,7 +8,7 @@ author_profile: false
 ## Preprints
 
  1. **Residual Transitivity implies Minimality for Markoff Surfaces over $p$-adic Integers, by Means of $p$-adic Flows.** preprint. [arXiv](https://arxiv.org/abs/2502.18976)
- 1. **Vieta Involutions on Tropical Markov Cubics.** preprint. [arXiv](https://arxiv.org/abs/2306.11357)
+ 1. **Tropical Dynamics of Markov Surfaces.** preprint. [arXiv](https://arxiv.org/abs/2306.11357)
 
 ## Published
 
