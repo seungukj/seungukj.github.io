@@ -20,8 +20,8 @@ For my other miscellaneous math interests, check out [my blog](https://seungukj.
 
 # How to pronounce my name
 
-I sometimes get questions on how to pronounce my name, **Seung uk**, properly. First above all, any attempt to pronounce the latinized name is very welcome. But if you want to be closer to the "original" pronunciation, let me list some ideas.
- * If you are familiar with a CJK language, try 승욱/スンウック/勝旭/胜旭 with your favorite way. (At least I do recognize the mandarin pronunciation of 胜旭.)
+I sometimes get questions on how to pronounce my name, **Seung uk**, properly. First of all, any attempt to pronounce the latinized name is very welcome. But if you want to be closer to the "original" pronunciation, let me list some ideas.
+ * If you are familiar with a CJK language, try 승욱/スンウック/勝旭/胜旭 with your favorite way. (At least I do recognize the Mandarin pronunciation of 胜旭.)
  * Based on [McCune-Reischauer System](https://en.wikipedia.org/wiki/McCune%E2%80%93Reischauer), I found that **Sŭng'wook** works very well for English speakers.
 
 Also, my last name **Jang** is in fact a cognate of Chinese surnames *Zhang* or *Chang*. Simply pronouncing *Zhang* sounds perfect to me!
