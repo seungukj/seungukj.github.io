@@ -18,5 +18,15 @@ My primary mathematical interest is about dynamical systems, especially those on
 
 For my other miscellaneous math interests, check out [my blog](https://seungukj.github.io/blog/).
 
+# How to pronounce my name
+
+I sometimes get questions on how to pronounce my name, **Seung uk**, properly. First above all, any attempt to pronounce the latinized name is very welcome. But if you want to be closer to the "original" pronunciation, let me list some ideas.
+ * If you are familiar with a CJK language, try 승욱/スンウック/勝旭/胜旭 with your favorite way. (At least I do recognize the mandarin pronunciation of 胜旭.)
+ * Based on [McCune-Reischauer System](https://en.wikipedia.org/wiki/McCune%E2%80%93Reischauer), I found that **Sŭng'wook** is reasonble for English speakers.
+
+Also, my last name **Jang** is in fact a cognate of Chinese surnames *Zhang* or *Chang*. Simply pronouncing *Zhang* sounds perfect to me!
+
+One quirk about my name is that, *Seung uk* (with the space) is my entire first name, so *uk* is **not** a middle name. This comes from an older Korean convention of spacing out given-name syllables on passports (a practice that is largely phased out now for obvious reasons). If you are citing my work in BibTeX, please format it as `Jang, {Seung uk}` rather than `Jang, Seung uk` so my first name stays intact.
+
 # Contact
  * email: seung-uk.jang [at] univ-rennes.fr 
