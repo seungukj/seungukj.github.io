@@ -8,7 +8,7 @@ author_profile: false
 ## Preprints
 
  1. (joint with *Alexandro Luna*) **Almost-Sure Constancy for the Dimensions of the Spectra of Bounded-Type Sturmian Hamiltonians.** preprint. [arXiv](https://arxiv.org/abs/2612.34690)
- 1. (joint with *Anton Gorodetski*, *Victor Kleptsyn*) **Invariant cone field for Sturmian trace maps.** preprint. [HAL](https://hal.science/view/index/docid/5913567)
+ 1. (joint with *Anton Gorodetski*, *Victor Kleptsyn*) **Invariant cone field for Sturmian trace maps.** preprint. [arXiv](https://arxiv.org/abs/2612.41141)
  1. **Residual Transitivity implies Minimality for Markoff Surfaces over $p$-adic Integers, by Means of $p$-adic Flows.** preprint. [arXiv](https://arxiv.org/abs/2502.18976)
  1. **Tropical Dynamics of Markov Surfaces.** preprint. [arXiv](https://arxiv.org/abs/2306.11357)
 
