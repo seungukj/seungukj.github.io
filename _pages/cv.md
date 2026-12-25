@@ -5,7 +5,7 @@ permalink: /cv/
 author_profile: true
 ---
 
-[pdf link](/files/Seung_uk_Jang-cv.pdf) ; last updated 2026. 12. 23.
+[pdf link](/files/Seung_uk_Jang-cv.pdf) ; last updated 2026. 12. 25.
 
 <object data="/files/Seung_uk_Jang-cv.pdf" type="application/pdf"
         width="700px" height="700px">
